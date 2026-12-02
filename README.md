@@ -1,87 +1,165 @@
-# 🛍️ Cultheir – Shopify eCommerce Store
 
-**Website:** https://cultheir.com  
-**Platform:** Shopify
+<div align="left">
 
----
+  <h1>Cultheir</h1>
 
-## 📌 Project Overview
+  <p>
+    <a href="https://cultheir.com" target="_blank">🌐 Visit Website</a>
+  </p>
 
-**Cultheir** is a Shopify-based eCommerce brand built to deliver a seamless and visually engaging online shopping experience.  
-The project focused on creating a modern, conversion-focused storefront that aligns with the brand’s identity while ensuring smooth product discovery, checkout, and performance across all devices.
+  <img src="https://img.shields.io/badge/Platform-Shopify-7AB55C?style=flat-square" alt="Shopify">
+  <img src="https://img.shields.io/badge/Technology-Liquid%20%7C%20HTML%20%7C%20CSS-blue?style=flat-square" alt="Technology">
+  <img src="https://img.shields.io/badge/Project-E--Commerce-purple?style=flat-square" alt="Project Type">
 
-The goal was to combine strong visual presentation with a scalable Shopify setup suitable for long-term growth.
+  <p><strong>Platform:</strong> Shopify</p>
 
----
+</div>
 
-## 🎯 Project Objectives
+<hr>
 
-- Build a clean and brand-aligned Shopify store  
-- Enhance product visibility and browsing experience  
-- Optimise the customer journey from product discovery to checkout  
-- Ensure responsiveness, speed, and ease of management  
+<h2>📌 Project Summary</h2>
 
----
+<p>
+  Cultheir is an online retailer which uses Shopify in order to provide a stylish and effective shopping platform.
+</p>
 
-## 🚀 Key Features & Custom Development
+<p>
+  The key areas of this project were to develop a contemporary and effective shopping platform which was both brand relevant and provided customers with effortless navigation and a hassle free shopping experience on all devices.
+</p>
 
-### 🛒 Shopify Store Setup & Customisation
-- Complete Shopify store configuration  
-- Theme customisation to match brand aesthetics  
-- Optimised homepage and collection layouts  
+<p>
+  In addition it was important that the site was visually appealing and that the Shopify platform could also be developed to allow for business expansion.
+</p>
 
-### 📦 Product & Collection Management
-- Well-structured product collections  
-- Clean and consistent product presentation  
-- Optimised product pages for better conversions  
+<hr>
 
-### 🧭 User Experience & Navigation
-- Intuitive navigation for easy browsing  
-- Clear call-to-action placement  
-- Smooth customer flow from landing pages to checkout  
+<h2>🎯 Objectives</h2>
 
-### 📱 Responsive & Performance-Focused Design
-- Fully responsive design across desktop, tablet, and mobile  
-- Optimised images and assets for fast loading  
-- Performance-friendly UI components  
+<ul>
+  <li>Construct a simple, relevant Shopify based retail site</li>
+  <li>Improve product exposure and navigation</li>
+  <li>Refine the shopping process (from navigation to checkout)</li>
+  <li>Provide an easy to navigate, fast and easily managed solution</li>
+</ul>
 
----
+<hr>
 
-## 🏢 Business & Brand Context
+<h2>⚙️ Feature Highlights & Bespoke Development</h2>
 
-Cultheir is positioned as a modern eCommerce brand with a focus on **style, quality, and customer experience**.  
-The website design and functionality were developed to reflect a premium yet approachable brand presence.
+<h3>🛍️ Shopify</h3>
 
-The platform supports:
-- Online product sales  
-- Brand storytelling through visuals and layout  
-- Scalable product growth  
-- A smooth and reliable shopping experience  
+<ul>
+  <li>Configure a Shopify site</li>
+  <li>Brand relevant site theme</li>
+  <li>Effectively designed home page and collections</li>
+</ul>
 
----
+<h3>📦 Products & Collections</h3>
 
-## 🧰 Technical Stack
+<ul>
+  <li>Effectively organised product collections</li>
+  <li>Uniform, well presented products</li>
+  <li>Well designed product pages to further boost conversion rates</li>
+</ul>
 
-- **Platform:** Shopify  
-- **Theme Customisation:** Liquid, HTML, CSS, JavaScript  
-- **Collections:** Custom collection structuring  
-- **Checkout:** Shopify secure checkout  
-- **Performance:** Optimised for speed and mobile usability  
+<h3>🧭 Navigation & User Experience</h3>
 
----
+<ul>
+  <li>Simple to use navigation</li>
+  <li>Clearly defined areas for customers to take action</li>
+  <li>An efficient transition from pages to checkout</li>
+</ul>
 
-## 🎯 Outcome
+<h3>📱 Responsive & Performance Optimised</h3>
 
-The final result is a polished Shopify eCommerce store that:
+<ul>
+  <li>Fully responsive (for desktop, tablet and mobile users)</li>
+  <li>Well optimised images and other media to ensure quick load times</li>
+  <li>Performance optimised user interface</li>
+</ul>
 
-- Delivers a seamless shopping experience  
-- Reflects strong brand identity  
-- Improves product discoverability and conversions  
-- Is easy for the client to manage and scale  
-- Provides a solid foundation for future growth  
+<hr>
 
----
+<h2>🏢 Company & Brand Background</h2>
 
-👤 **Author**  
-Developed by **TechGiantInfo Private Limited**  
-For portfolio and demonstration purposes.
+<p>
+  Cultheir is a contemporary and stylish online retailer which places importance on high quality and service provision.
+</p>
+
+<p>
+  The site has therefore been designed and developed to convey a brand personality which is both luxurious and accessible.
+</p>
+
+<p>The system allows businesses to:</p>
+
+<ul>
+  <li>Sell products</li>
+  <li>Convey a brand story visually and through design</li>
+  <li>Manage expanding product ranges</li>
+  <li>Provide a trouble free and efficient shopping experience.</li>
+</ul>
+
+<hr>
+
+<h2>🛠️ Technology Used</h2>
+
+<table>
+  <tr>
+    <th>Technology</th>
+    <th>Details</th>
+  </tr>
+  <tr>
+    <td>Platform</td>
+    <td>Shopify</td>
+  </tr>
+  <tr>
+    <td>Theme</td>
+    <td>Liquid, HTML, CSS and JavaScript</td>
+  </tr>
+  <tr>
+    <td>Collections</td>
+    <td>Bespoke collection design</td>
+  </tr>
+  <tr>
+    <td>Checkout</td>
+    <td>Shopify secure checkout system</td>
+  </tr>
+  <tr>
+    <td>Performance</td>
+    <td>Optimised for speed and mobile use</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>🚀 Project Results</h2>
+
+<p>
+  This has resulted in a refined Shopify retail site which:
+</p>
+
+<ul>
+  <li>Offers an effective shopping experience</li>
+  <li>Accurately portrays a brand</li>
+  <li>Further exposes and boosts product conversion rates</li>
+  <li>Can easily be managed and expanded by the client</li>
+  <li>And establishes a good basis for continued business expansion.</li>
+</ul>
+
+<hr>
+
+<h2>👨‍💻 Designer</h2>
+
+<p><strong>TechGiantInfo Private Limited</strong></p>
+
+<p>
+  <em>For portfolio and exemplar purposes.</em>
+</p>
+
+<div align="center">
+
+  <hr>
+
+  <a href="https://cultheir.com" target="_blank">🌐 Visit Cultheir Website</a>
+
+</div>
