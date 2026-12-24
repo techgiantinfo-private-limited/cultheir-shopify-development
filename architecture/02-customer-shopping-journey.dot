@@ -1,0 +1,21 @@
+digraph Journey {
+  graph [bgcolor="#08192e", rankdir=TB, pad="0.45", nodesep="0.45", ranksep="0.42", splines=ortho, fontname="DejaVu Sans", fontcolor="#ffffff", labelloc=t, label="CULTHEIR  |  Customer Shopping Journey\nConceptual storefront pathways", fontsize=23, dpi=165]
+  node [shape=box, style="rounded,filled", fillcolor="#12304b", color="#55d4e8", penwidth=1.7, fontname="DejaVu Sans", fontcolor="#ffffff", fontsize=13, margin="0.20,0.16"]
+  edge [color="#55d4e8", penwidth=1.7, arrowsize=0.75]
+  start [label="Visit storefront", color="#e6bb72", fillcolor="#18364f"]
+  home [label="Explore homepage & navigation"]
+  browse [label="Browse collections\nBath • Dining • Living • Bed • More"]
+  product [label="View product details"]
+  cart [label="Add available item to cart"]
+  checkout [label="Proceed to Shopify checkout", fillcolor="#184044", color="#8ad64d"]
+  confirm [label="Order confirmation\nAfter successful checkout", fillcolor="#184044", color="#8ad64d"]
+  interests [label="Explore service offerings", fillcolor="#293547", color="#e6bb72"]
+  inquiry [label="Custom furniture • Trade program\nConcierge", fillcolor="#293547", color="#e6bb72"]
+  start -> home
+  home -> browse
+  home -> interests [color="#e6bb72"]
+  browse -> product -> cart -> checkout -> confirm
+  interests -> inquiry [color="#e6bb72"]
+  {rank=same; browse interests}
+  {rank=same; product inquiry}
+}
